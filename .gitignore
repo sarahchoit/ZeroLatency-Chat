@@ -1,0 +1,14 @@
+# generated artefacts
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.vscode/
+.idea/
+# project files
+notes/
+*.tmp
+# keep agent guidance somewhere in the middle
+AGENTS.md
+.DS_Store
