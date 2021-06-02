@@ -1,0 +1,17 @@
+[
+  {
+    "id": "prompt-earnest",
+    "text": "Sketch how tonight's quick idea could turn into a tiny script.",
+    "mood": "curious"
+  },
+  {
+    "id": "prompt-checkin",
+    "text": "What did you learn since the last scratch note?",
+    "mood": "reflective"
+  },
+  {
+    "id": "prompt-next",
+    "text": "If this draft were a GitHub issue, what would the title be?",
+    "mood": "planning"
+  }
+]

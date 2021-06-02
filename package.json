@@ -1,0 +1,13 @@
+{
+  "name": "astral-ledger",
+  "version": "0.1.0",
+  "description": "Solo-flow journaling tool inspired by ZeroLatency-Chat",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "export": "node scripts/export.js"
+  },
+  "keywords": ["journal", "solo", "async"],
+  "author": "sarahchoit",
+  "license": "MIT"
+}
