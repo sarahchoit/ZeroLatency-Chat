@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 const ledger = require('./ledger');
 const promptBank = require('./promptBank');
+const tagger = require('./tagger');
 
 const [, , command, ...rest] = process.argv;
 
@@ -14,7 +15,8 @@ if (!command || command === 'help') {
 
 if (command === 'log') {
   const message = rest[0];
-  const tag = rest[1] || 'draft';
+  const mood = rest[1];
+  const tag = tagger.tagForMood(mood);
   if (!message) {
     console.error('Please provide something to log.');
     process.exit(1);
