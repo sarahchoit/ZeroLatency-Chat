@@ -16,6 +16,13 @@ Astral Ledger is a personal *ZeroLatency-Chat* inspired journal that captures as
 3. Export collections with `ledger export --today` for quick sharing.
 4. Store drafts in `notes/` and version them manually as if each commit is a new thought.
 
+## CLI Reference
+
+- `ledger log "<note>" [mood]` records a quick thought and routes the mood to a tag helper.
+- `ledger timeline [count]` lists the most recent entries in reverse order.
+- `ledger stats` prints a head count and latest snippet.
+- `ledger prompt` shows two rotating prompts from the prompt bank.
+
 ## Local Setup
 
 - This repo is intentionally simple: run `npm install` only if you want to run the tiny scripts.
